@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LobbySlam — beat this throw</title>
+<meta property="og:title" content="Beat my throw in LobbySlam">
+<meta property="og:description" content="3D trick-shot duels with friends. Your move.">
+<meta name="apple-itunes-app" content="app-id=6821684045">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: linear-gradient(#1B1D3A, #2F3B63); color: #fff; font-family: ui-rounded, -apple-system, system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; }
+  h1 { font-size: 32px; margin: 0 0 12px; }
+  p { color: rgba(255,255,255,.78); font-size: 17px; line-height: 1.45; margin: 0 0 24px; }
+  a.button { display: inline-block; padding: 16px 28px; border-radius: 999px; background: #FF6B4A; color: #1B1D3A; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Your friend challenged you</h1>
+  <p id="text">Install LobbySlam on iPhone, then open this link again to watch their throw and beat it.</p>
+  <a class="button" id="cta" href="https://apps.apple.com/app/id6821684045">Get LobbySlam</a>
+</main>
+<script>
+  const lang = (navigator.language || "en").slice(0, 2);
+  const copy = {
+    ru: ["Друг бросил тебе вызов", "Установи LobbySlam на iPhone и открой эту ссылку снова — увидишь бросок друга и сможешь его побить.", "Скачать LobbySlam"],
+    uk: ["Друг кинув тобі виклик", "Встанови LobbySlam на iPhone і відкрий це посилання знову — побачиш кидок друга й зможеш його побити.", "Завантажити LobbySlam"]
+  }[lang];
+  if (copy) {
+    document.documentElement.lang = lang;
+    document.getElementById("title").textContent = copy[0];
+    document.getElementById("text").textContent = copy[1];
+    document.getElementById("cta").textContent = copy[2];
+  }
+</script>
+</body>
+</html>

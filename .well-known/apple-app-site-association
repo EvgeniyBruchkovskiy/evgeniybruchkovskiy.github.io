@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["J9LW2QV3T6.com.wamabel.lobbyslam"],
+        "components": [
+          { "/": "/l/*", "comment": "LobbySlam link challenges" }
+        ]
+      }
+    ]
+  }
+}
